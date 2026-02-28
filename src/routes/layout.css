@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@theme {
+	--color-background: #0f172a;
+	--color-surface: #1e293b;
+	--color-primary: #4f46e5;
+	--color-secondary: #10b981;
+	--color-border: #334155;
+	--color-text-primary: #f8fafc;
+	--color-text-muted: #94a3b8;
+}
+
+@layer base {
+	* {
+		@apply box-border;
+	}
+
+	html,
+	body {
+		@apply m-0 p-0 w-dvw h-dvh bg-background text-text-primary;
+	}
+}
